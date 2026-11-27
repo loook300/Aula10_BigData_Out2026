@@ -1,19 +1,24 @@
-def soma (x,y):
-    b = x + y
-    return b
+#def soma (x,y):
+   # b = x + y
+   # return b
 
-def sub (x,y):
-    b = x - y
-    return b
+#def sub (x,y):
+#    b = x - y
+#    return b
 
-def mult (x,y):
-    b = x * y
-    return b
+#def mult (x,y):
+#    b = x * y
+#    return b
 
-def div (x,y):
-    b = x / y
-    return b
+#def div (x,y):
+#    b = x / y
+#    return b
 
+
+import random
+import subprocess
+
+from auxiliar.operacoes import soma,sub,mult,div 
 
 while True:
     num1 = float (input('Informe um numero '))

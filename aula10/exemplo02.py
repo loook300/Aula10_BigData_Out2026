@@ -1,3 +1,8 @@
+import random
+import subprocess
+
+
+
 def dobro(x):
     r = x *2 
     return r
@@ -11,7 +16,15 @@ def quadrado(x):
     r = x * x
     return r
 
-num = float(input ('Informe um numero: '))
+
+
+subprocess.run('cls',shell=True)
+
+#num = float(input ('Informe um numero: '))
+
+num =random.randint(10,100)
+
+print(f'\nNúmero {num}')
 
 print("""
     [2] - Dobro

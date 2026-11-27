@@ -1,5 +1,5 @@
 def calcule_multa(p):
-    b = p  * MULTA
+    b = p  * M
 
     return b
 
